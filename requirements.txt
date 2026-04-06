@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+requests
+beautifulsoup4
+sentence-transformers
+transformers
+torch
+python-dotenv
